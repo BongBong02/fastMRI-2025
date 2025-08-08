@@ -1,0 +1,51 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Installer scripts (if large)
+Miniconda*.sh
+Anaconda*.sh
+
+# Model checkpoints / weights
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.npz
+*.pkl
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.png
+
+# Logs and outputs
+*.log
+logs/
+output/
+checkpoints/
+
+# Dataset folders
+data/
+datasets/
+results/
+
+# Git-specific
+.gitmodules
